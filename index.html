@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paz Eterna - Funerária</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2c-4.418 0-8 3.582-8 8 0 2.761 1.403 5.193 3.536 6.642l.464.314v3.044c0 1.104.896 2 2 2h4c1.104 0 2-.896 2-2v-3.044l.464-.314c2.133-1.449 3.536-3.881 3.536-6.642 0-4.418-3.582-8-8-8z"/>
+        </svg>
+        <span>Paz Eterna</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#home" class="nav-link active" data-page="home">Home</a>
+        <a href="#memorial" class="nav-link" data-page="memorial">Memorial</a>
+        <a href="#servicos" class="nav-link" data-page="servicos">Serviços</a>
+        <a href="#contato" class="nav-link" data-page="contato">Contato</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Home Page -->
+    <div id="home-page" class="page active">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1754812567084-363c3fc3cfd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1920" alt="Natureza serena">
+          <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+          <h1 class="hero-title fade-in">Uma despedida com dignidade e respeito</h1>
+          <p class="hero-text fade-in">Cuidamos de cada detalhe para honrar a memória de quem você ama</p>
+          <a href="#contato" class="btn btn-primary fade-in" data-page="contato">Entre em contato</a>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="services-preview">
+        <div class="container">
+          <div class="section-header">
+            <h2>Nossos Serviços</h2>
+            <p class="subtitle">Oferecemos cuidado completo em momentos delicados</p>
+          </div>
+
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </div>
+              <h3>Velório</h3>
+              <p>Espaços acolhedores e tranquilos para despedidas respeitosas</p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 6v6l4 2"></path>
+                </svg>
+              </div>
+              <h3>Flores e Decoração</h3>
+              <p>Arranjos florais naturais que trazem paz e beleza</p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <h3>Disponibilidade 24h</h3>
+              <p>Atendimento dedicado a qualquer hora do dia ou noite</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Memorial CTA -->
+      <section class="memorial-cta">
+        <div class="container text-center">
+          <h2>Memorial</h2>
+          <p class="subtitle">Preserve e honre a memória de quem partiu</p>
+          <a href="#memorial" class="btn btn-dark" data-page="memorial">Visitar Memorial</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- Memorial Page -->
+    <div id="memorial-page" class="page">
+      <section class="page-content">
+        <div class="container">
+          <div class="page-header">
+            <h1 class="fade-in">Memorial</h1>
+            <p class="subtitle fade-in">Em memória de vidas que tocaram nossos corações</p>
+          </div>
+
+          <div class="memorial-grid" id="memorial-grid"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Services Page -->
+    <div id="servicos-page" class="page">
+      <section class="page-hero">
+        <div class="page-hero-image">
+          <img src="https://images.unsplash.com/photo-1603208820463-77c9cd6fabe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1920" alt="Flores brancas">
+          <div class="page-hero-overlay"></div>
+        </div>
+        <div class="page-hero-content">
+          <h1 class="fade-in">Nossos Serviços</h1>
+          <p class="fade-in">Cuidado integral em cada etapa da despedida</p>
+        </div>
+      </section>
+
+      <section class="services-section">
+        <div class="container">
+          <div class="services-grid-full">
+            <div class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </div>
+              <h3>Velório</h3>
+              <p>Espaços preparados com carinho e respeito, proporcionando um ambiente acolhedor para a despedida.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 6v6l4 2"></path>
+                </svg>
+              </div>
+              <h3>Flores e Decoração</h3>
+              <p>Arranjos florais cuidadosamente selecionados que trazem beleza natural e paz ao ambiente.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <h3>Atendimento 24 horas</h3>
+              <p>Disponibilidade total para atender sua família a qualquer momento, com dedicação e respeito.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <h3>Assessoria Familiar</h3>
+              <p>Equipe preparada para dar suporte e orientação em todos os momentos necessários.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </div>
+              <h3>Transporte</h3>
+              <p>Veículos adequados e dignos para o translado com todo cuidado e segurança.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+              </div>
+              <h3>Documentação</h3>
+              <p>Auxílio completo com toda documentação necessária, facilitando processos burocráticos.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="container text-center">
+          <h2>Estamos aqui para ajudar</h2>
+          <p class="subtitle">Entre em contato conosco para mais informações sobre nossos serviços</p>
+          <a href="#contato" class="btn btn-dark" data-page="contato">Fale conosco</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contato-page" class="page">
+      <section class="page-content">
+        <div class="container">
+          <div class="page-header">
+            <h1 class="fade-in">Entre em Contato</h1>
+            <p class="subtitle fade-in">Estamos disponíveis para atendê-lo com respeito e dedicação</p>
+          </div>
+
+          <div class="contact-container">
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Telefone</h3>
+                  <p>(11) 99999-9999</p>
+                  <p>(11) 3333-3333</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Email</h3>
+                  <p>contato@pazeterna.com.br</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Endereço</h3>
+                  <p>Rua das Flores, 123<br>Centro - Natal, RN<br>CEP: 01234-567</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Horário de Atendimento</h3>
+                  <p>24 horas por dia<br>7 dias por semana</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+              <h2>Envie uma mensagem</h2>
+              <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                  <label for="name">Nome</label>
+                  <input type="text" id="name" placeholder="Seu nome completo" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" placeholder="seu@email.com" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">Telefone</label>
+                  <input type="tel" id="phone" placeholder="(84) 99999-9999" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Mensagem</label>
+                  <textarea id="message" rows="5" placeholder="Como podemos ajudá-lo?" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-dark btn-full">Enviar mensagem</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Tribute Page -->
+    <div id="tribute-page" class="page">
+      <section class="page-content">
+        <div class="container">
+          <a href="#memorial" class="back-link" data-page="memorial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            Voltar ao Memorial
+          </a>
+
+          <div id="tribute-content" class="tribute-content"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2c-4.418 0-8 3.582-8 8 0 2.761 1.403 5.193 3.536 6.642l.464.314v3.044c0 1.104.896 2 2 2h4c1.104 0 2-.896 2-2v-3.044l.464-.314c2.133-1.449 3.536-3.881 3.536-6.642 0-4.418-3.582-8-8-8z"/>
+          </svg>
+          <span>Paz Eterna</span>
+        </div>
+        <p>Com respeito e cuidado em cada momento</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
