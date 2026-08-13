@@ -5,7 +5,7 @@ const memorials = [
     name: "Maria da Silva",
     birth: "15/03/1945",
     death: "02/01/2026",
-    photo: "https://images.unsplash.com/photo-1770409102621-cfa7af748dd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    photo: "https://media.gazetadopovo.com.br/2020/07/15184454/abordagem-centrada-pessoa-idosa-1280x720.jpg",
     tribute: "Maria foi uma pessoa de coração imenso, dedicada à família e aos amigos. Sua gentileza e sabedoria permanecerão conosco para sempre. Deixou um legado de amor e compaixão que inspira a todos que tiveram o privilégio de conhecê-la."
   },
   {
@@ -37,7 +37,7 @@ const memorials = [
     name: "Helena Rodrigues",
     birth: "18/02/1948",
     death: "22/09/2025",
-    photo: "https://images.unsplash.com/photo-1764332688848-fe7b2f6e43af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    photo: "https://i.pinimg.com/736x/66/72/95/667295a769dfe342181879e476fd0775.jpg",
     tribute: "Helena era a personificação da bondade. Seu cuidado pelos outros e sua generosidade não tinham limites. Saudades eternas."
   },
   {
@@ -45,7 +45,7 @@ const memorials = [
     name: "Rosa Ferreira",
     birth: "30/07/1950",
     death: "12/08/2025",
-    photo: "https://images.unsplash.com/photo-1761580525127-392880387ca4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    photo: "https://sinasefe.org.br/site/wp-content/uploads/sites/3/2025/09/0685-Site.png",
     tribute: "Rosa viveu uma vida plena, cercada de amor. Sua sabedoria e paz interior inspiraram todos ao seu redor. Que encontre descanso eterno."
   }
 ];
